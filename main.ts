@@ -4,11 +4,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // ~29% month; US spot ETFs took in ~$571M in the week ending Dec 11,
 // ending six straight weeks (~$7.8B) of net outflows (Farside/SoSoValue
 // via The Block). The call: flow reversal carries price through the
-// $50k round number by next Friday.
+// $50k round number by next Friday. Revision: guard the gate bounds as
+// named constants so the check below reads as the kit states it.
+const GATE_MIN = 1;
+const GATE_MAX = 160;
 const line =
   "Bitcoin closes next Friday at $50,480: spot ETFs just took in $571M, ending six straight weeks and $7.8B of outflows — sellers are spent.";
 
-if ([...line].length < 1 || [...line].length > 160) {
+if ([...line].length < GATE_MIN || [...line].length > GATE_MAX) {
   throw new Error(`line is ${[...line].length} characters; gate is 1-160`);
 }
 
