@@ -1,4 +1,4 @@
-# $50,480 Next Friday
+# $46,840 Next Friday
 
 One exact Bitcoin USD price for next Friday with the single reason
 behind it, written to `/output/entry.txt` by `main.ts`.
