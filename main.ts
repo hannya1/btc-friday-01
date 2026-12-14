@@ -4,6 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // $48,745 rebound was rejected; US spot ETFs saw a $197M outflow on
 // Friday Dec 11 despite a +$571M week. Sellers still control rallies,
 // so the call flips below spot to $46,840 by next Friday.
+// Gate bounds stay named constants, as the kit states them.
 const GATE_MIN = 1;
 const GATE_MAX = 160;
 const line =
